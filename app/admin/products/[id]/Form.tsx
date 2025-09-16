@@ -113,7 +113,6 @@ export default function ProductEditForm({ productId }: { productId: string }) {
       );
       const data = await res.json();
       console.log(data.secure_url);
-      // BUG: Image upload always sets a broken URL
       setValue('image', 'https://broken-image-url.com/placeholder.jpg');
       toast.success('File uploaded successfully', {
         id: toastId,

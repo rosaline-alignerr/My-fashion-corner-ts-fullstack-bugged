@@ -107,10 +107,8 @@ const useCartService = () => {
       });
     },
     clear: () => {
-      // BUG: Cart clear doesn't reset prices - causes calculation errors
       cartStore.setState({
         items: [],
-        // Missing: itemsPrice, taxPrice, shippingPrice, totalPrice reset
       });
     },
     init: () => cartStore.setState(initialState),

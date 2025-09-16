@@ -26,8 +26,7 @@ export const SearchBox = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // BUG: Search always redirects to empty search regardless of input
-    router.push(`/search?category=all&q=`);
+    router.push(`/search?category=${formCategory}&q=${formQuery}`);
   };
 
   return (
